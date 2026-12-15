@@ -1,17 +1,12 @@
 ---
 name: ambition
 description: >-
-  Raise the ambition of a task before doing it: aim at the real outcome
-  (altitude), use expert-grade methods, raw data, and an outside judge (depth),
-  and borrow methods from other fields (range). Use when the user invokes
-  /ambition, asks to make a prompt or plan more ambitious, deeper, or less
-  generic, says output is shallow or generic, or starts an open-ended
-  deliverable meant to drive a decision (business review, strategy memo,
-  analysis, research write-up, roadmap, pitch) or a recurring task they keep
-  re-requesting. Do not use for well-scoped bug fixes, small edits, factual
-  questions, rewording, quick or time-boxed asks, mid-task follow-ups, creative
-  pieces where the user's vision is the point, or work whose scope the user
-  fixed. For prompts inside AI products, use ai-engineering instead.
+  Raise a task's ambition: real outcome, expert methods, outside judge. Use
+  when the user asks to make a prompt or plan more ambitious, calls a result
+  generic, says a task recurs, sets a measurable target with the method open,
+  or starts an open-ended deliverable that feeds a decision (business review,
+  strategy memo, meeting research). Skip fixed-scope edits. For prompts inside
+  AI products, use ai-engineering.
 argument-hint: "[task, prompt, or plan to upgrade]"
 ---
 
